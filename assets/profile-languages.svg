@@ -20,29 +20,29 @@
   <text x="24" y="58" fill="#8b98a9" font-size="11">by bytes committed across public repositories</text>
   <g clip-path="url(#barRadius)">
     <clipPath id="barRadius"><rect x="24" y="82" width="422" height="14" rx="7"/></clipPath>
-    <rect x="24.00" y="82" width="65.55" height="14" fill="#00B4AB">
+    <rect x="24.00" y="82" width="65.24" height="14" fill="#00B4AB">
       <title>Dart 15.5%</title>
-      <animate attributeName="width" values="0;0;65.55;65.55" keyTimes="0;0.00;0.45;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;0;65.24;65.24" keyTimes="0;0.00;0.45;1" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <rect x="89.55" y="82" width="64.54" height="14" fill="#e34c26">
-      <title>HTML 15.3%</title>
-      <animate attributeName="width" values="0;0;64.54;64.54" keyTimes="0;0.08;0.53;1" dur="9s" repeatCount="indefinite"/>
+    <rect x="89.24" y="82" width="64.25" height="14" fill="#e34c26">
+      <title>HTML 15.2%</title>
+      <animate attributeName="width" values="0;0;64.25;64.25" keyTimes="0;0.08;0.53;1" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <rect x="154.09" y="82" width="61.16" height="14" fill="#f34b7d">
-      <title>C++ 14.5%</title>
-      <animate attributeName="width" values="0;0;61.16;61.16" keyTimes="0;0.16;0.61;1" dur="9s" repeatCount="indefinite"/>
+    <rect x="153.49" y="82" width="60.87" height="14" fill="#f34b7d">
+      <title>C++ 14.4%</title>
+      <animate attributeName="width" values="0;0;60.87;60.87" keyTimes="0;0.16;0.61;1" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <rect x="215.25" y="82" width="52.84" height="14" fill="#DA3434">
+    <rect x="214.36" y="82" width="52.59" height="14" fill="#DA3434">
       <title>CMake 12.5%</title>
-      <animate attributeName="width" values="0;0;52.84;52.84" keyTimes="0;0.24;0.69;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;0;52.59;52.59" keyTimes="0;0.24;0.69;1" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <rect x="268.10" y="82" width="45.15" height="14" fill="#00ADD8">
-      <title>Go 10.7%</title>
-      <animate attributeName="width" values="0;0;45.15;45.15" keyTimes="0;0.32;0.77;1" dur="9s" repeatCount="indefinite"/>
+    <rect x="266.96" y="82" width="44.94" height="14" fill="#00ADD8">
+      <title>Go 10.6%</title>
+      <animate attributeName="width" values="0;0;44.94;44.94" keyTimes="0;0.32;0.77;1" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <rect x="313.25" y="82" width="36.07" height="14" fill="#3572A5">
-      <title>Python 8.5%</title>
-      <animate attributeName="width" values="0;0;36.07;36.07" keyTimes="0;0.40;0.85;1" dur="9s" repeatCount="indefinite"/>
+    <rect x="311.89" y="82" width="37.88" height="14" fill="#3572A5">
+      <title>Python 9.0%</title>
+      <animate attributeName="width" values="0;0;37.88;37.88" keyTimes="0;0.40;0.85;1" dur="9s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g>
@@ -53,12 +53,12 @@
   <g>
     <circle cx="247" cy="122" r="5" fill="#e34c26"/>
     <text x="260" y="126" fill="#e6edf3" font-size="12" font-weight="600">HTML</text>
-    <text x="358" y="126" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">15.3%</text>
+    <text x="358" y="126" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">15.2%</text>
   </g>
   <g>
     <circle cx="29" cy="146" r="5" fill="#f34b7d"/>
     <text x="42" y="150" fill="#e6edf3" font-size="12" font-weight="600">C++</text>
-    <text x="140" y="150" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">14.5%</text>
+    <text x="140" y="150" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">14.4%</text>
   </g>
   <g>
     <circle cx="247" cy="146" r="5" fill="#DA3434"/>
@@ -68,12 +68,12 @@
   <g>
     <circle cx="29" cy="170" r="5" fill="#00ADD8"/>
     <text x="42" y="174" fill="#e6edf3" font-size="12" font-weight="600">Go</text>
-    <text x="140" y="174" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">10.7%</text>
+    <text x="140" y="174" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">10.6%</text>
   </g>
   <g>
     <circle cx="247" cy="170" r="5" fill="#3572A5"/>
     <text x="260" y="174" fill="#e6edf3" font-size="12" font-weight="600">Python</text>
-    <text x="358" y="174" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">8.5%</text>
+    <text x="358" y="174" fill="#8b98a9" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">9.0%</text>
   </g>
   <g clip-path="url(#cardClip)">
     <rect x="-170" y="0" width="170" height="196" fill="url(#sweep)" opacity="0.07">
